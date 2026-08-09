@@ -103,7 +103,10 @@ jobs:
         env:
           SITE_URL: ${{ env.SITE_URL }}
           BASE_PATH: ${{ env.BASE_PATH }}
-          GITHUB_USER: ${{ vars.GITHUB_USER }}
+          # vars.GITHUB_USER can't exist — GitHub rejects Actions variable names
+          # starting with the reserved GITHUB_ prefix. github.repository_owner
+          # resolves to the same value automatically, so use that instead.
+          GITHUB_USER: ${{ vars.GITHUB_USER || github.repository_owner }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
