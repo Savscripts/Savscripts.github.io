@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Six Sigma Green Belt",
+    "issuer": "Professional Certification",
+    "date": "Earned",
+    "status": "Earned",
+    "type": "certification",
+    "description": "Process-improvement methods supporting root-cause analysis, workflow optimization, quality management, and measurable operational change.",
+    "credentialUrl": ""
+  },
+  {
+    "name": "Good Clinical Practice (GCP)",
+    "issuer": "Professional Certification",
+    "date": "Earned",
+    "status": "Earned",
+    "type": "certification",
+    "description": "Principles and responsibilities for ethical, compliant clinical research and reliable clinical data practices.",
+    "credentialUrl": ""
+  },
+  {
+    "name": "General Data Protection Regulation (GDPR)",
+    "issuer": "Professional Certification",
+    "date": "Earned",
+    "status": "Earned",
+    "type": "certification",
+    "description": "Data-protection principles relevant to regulated records, privacy, documentation, and responsible information handling.",
+    "credentialUrl": ""
+  },
+  {
+    "name": "Project Management",
+    "issuer": "Professional Certification",
+    "date": "Earned",
+    "status": "Earned",
+    "type": "certification",
+    "description": "Planning, stakeholder coordination, documentation, and execution practices for cross-functional initiatives.",
+    "credentialUrl": ""
+  },
+  {
+    "name": "MS in Business Analytics",
+    "issuer": "Seattle University",
+    "date": "March 2026",
+    "status": "Earned",
+    "type": "professional-development",
+    "description": "Graduate study at the Albers School of Business & Economics, recognized on the Albers Dean's Honors List for academic excellence.",
+    "credentialUrl": ""
+  }
+]

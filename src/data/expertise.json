@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "key": "bi-reporting",
+      "icon": "presentation-chart-bar",
+      "title": "BI Reporting & Dashboards",
+      "description": "SQL reporting, Tableau dashboards, Excel analysis, KPI design, and data storytelling that turn operational questions into decision-ready insight."
+    },
+    {
+      "key": "data-quality",
+      "icon": "circle-stack",
+      "title": "Data Quality & Validation",
+      "description": "Monitoring, reconciliation, testing, and stakeholder validation to resolve discrepancies and keep reporting accurate, traceable, and audit-ready."
+    },
+    {
+      "key": "process-analysis",
+      "icon": "arrow-path",
+      "title": "Business Process Analysis",
+      "description": "Requirements gathering, process mapping, SOP development, change control, and workflow improvement grounded in clear documentation and measurable outcomes."
+    },
+    {
+      "key": "healthcare",
+      "icon": "shield-check",
+      "title": "Healthcare & Regulatory Analytics",
+      "description": "Clinical and drug-safety data, medical coding, pharmacovigilance, and regulatory reporting experience across FDA and EMA environments."
+    }
+  ]
+}

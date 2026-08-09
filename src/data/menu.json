@@ -1,0 +1,40 @@
+{
+  "sections": [
+    {
+      "label": "About",
+      "shortLabel": "About",
+      "href": "#about",
+      "desc": "Background, education, and analytical approach"
+    },
+    {
+      "label": "Expertise",
+      "shortLabel": "Expertise",
+      "href": "#expertise",
+      "desc": "Business intelligence and process capabilities"
+    },
+    {
+      "label": "Skills",
+      "shortLabel": "Skills",
+      "href": "#skills",
+      "desc": "Analytics tools, methods, and platforms"
+    },
+    {
+      "label": "Projects",
+      "shortLabel": "Projects",
+      "href": "#projects",
+      "desc": "Selected analytics and modeling work"
+    },
+    {
+      "label": "Certifications",
+      "shortLabel": "Certs",
+      "href": "#certifications",
+      "desc": "Education, training, and credentials"
+    },
+    {
+      "label": "Contact",
+      "shortLabel": "Contact",
+      "href": "#contact",
+      "desc": "Discuss an opportunity or connect"
+    }
+  ]
+}

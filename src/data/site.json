@@ -1,0 +1,77 @@
+{
+  "title": "Savgun Kaur | Business Intelligence & Process Analyst",
+  "description": "Portfolio of Savgun Kaur, a business intelligence and process analyst specializing in SQL reporting, Tableau dashboards, data quality, healthcare analytics, and process improvement.",
+  "ogSiteName": "Savgun Kaur Portfolio",
+  "shortName": "SAVGUN",
+  "tagline": "Business intelligence · Process improvement · Healthcare analytics",
+  "themeStorageKey": "portfolio-theme",
+  "web3formsKey": "e3690326-9bc2-42c0-89e9-1e9388f95b11",
+  "retroTvCount": 21,
+  "seoKeywords": [
+    "Savgun Kaur",
+    "Business Intelligence Analyst",
+    "Business Process Analyst",
+    "SQL Reporting",
+    "Tableau Dashboards",
+    "Healthcare Analytics",
+    "Data Quality",
+    "Process Improvement",
+    "Business Analytics",
+    "RCA CAPA",
+    "Six Sigma",
+    "Regulatory Reporting",
+    "Pharmacovigilance",
+    "Data Visualization",
+    "Seattle Analyst"
+  ],
+  "navExternal": [
+    {
+      "label": "GitHub",
+      "desc": "Analytics projects and technical work",
+      "personalKey": "github",
+      "urlTemplate": "https://github.com/{value}"
+    },
+    {
+      "label": "LinkedIn",
+      "desc": "Professional profile and experience",
+      "personalKey": "linkedin",
+      "urlTemplate": "https://linkedin.com/in/{value}"
+    },
+    {
+      "label": "Email",
+      "desc": "Best way to reach me about opportunities",
+      "personalKey": "email",
+      "urlTemplate": "mailto:{value}"
+    }
+  ],
+  "serviceSites": [
+    {
+      "badge": "Project Work",
+      "badgeColor": "#6366f1",
+      "cardAccent": "#6366f1",
+      "glowColor": "rgba(99, 102, 241, 0.12)",
+      "iconBg": "rgba(99, 102, 241, 0.1)",
+      "iconBorder": "rgba(99, 102, 241, 0.18)",
+      "iconType": "web",
+      "name": "GitHub Portfolio",
+      "url": "https://github.com/Savscripts",
+      "description": "Analytics projects spanning dashboards, forecasting, segmentation, statistical modeling, and financial analysis.",
+      "features": ["Business Intelligence", "Predictive Analytics", "Data Visualization"],
+      "ctaText": "View Projects"
+    },
+    {
+      "badge": "Professional Profile",
+      "badgeColor": "#10b981",
+      "cardAccent": "#10b981",
+      "glowColor": "rgba(16, 185, 129, 0.15)",
+      "iconBg": "rgba(16, 185, 129, 0.1)",
+      "iconBorder": "rgba(16, 185, 129, 0.2)",
+      "iconType": "server",
+      "name": "LinkedIn",
+      "url": "https://linkedin.com/in/savgun-kaur",
+      "description": "Professional experience across business analysis, healthcare data, regulatory operations, and process improvement.",
+      "features": ["Business Analysis", "Healthcare & Regulatory", "Process Improvement"],
+      "ctaText": "Connect on LinkedIn"
+    }
+  ]
+}

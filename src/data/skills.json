@@ -1,0 +1,71 @@
+{
+  "section": {
+    "eyebrow": "What I work with",
+    "heading": "Analytics & Process Toolkit"
+  },
+  "categories": [
+    {
+      "title": "BI & Reporting",
+      "skills": [
+        { "name": "Tableau", "icon": "simple-icons:tableau", "color": "#E97627" },
+        { "name": "Excel", "icon": "simple-icons:microsoftexcel", "color": "#217346" },
+        { "name": "SQL Reporting", "icon": "simple-icons:mysql", "color": "#4479A1" },
+        { "name": "KPI Scorecards", "icon": "simple-icons:googleanalytics", "color": "#E37400" }
+      ]
+    },
+    {
+      "title": "Data & Programming",
+      "skills": [
+        { "name": "Python", "icon": "simple-icons:python", "color": "#3776AB" },
+        { "name": "MySQL", "icon": "simple-icons:mysql", "color": "#4479A1" },
+        { "name": "R", "icon": "devicon:r", "color": "#276DC3" },
+        { "name": "PySpark", "icon": "simple-icons:apachespark", "color": "#E25A1C" },
+        { "name": "MongoDB", "icon": "simple-icons:mongodb", "color": "#47A248" }
+      ]
+    },
+    {
+      "title": "Analysis Methods",
+      "skills": [
+        { "name": "Data Modeling", "icon": "simple-icons:databricks", "color": "#FF3621" },
+        { "name": "Forecasting", "icon": "simple-icons:scikitlearn", "color": "#F7931E" },
+        { "name": "PCA & Clustering", "icon": "simple-icons:scikitlearn", "color": "#29ABE2" },
+        { "name": "NLP", "icon": "simple-icons:python", "color": "#FFD43B" }
+      ]
+    },
+    {
+      "title": "Process & Quality",
+      "skills": [
+        { "name": "Six Sigma", "icon": "simple-icons:leanpub", "color": "#00A47C" },
+        { "name": "RCA / CAPA", "icon": "simple-icons:checkmarx", "color": "#54B848" },
+        { "name": "UAT & Validation", "icon": "simple-icons:testinglibrary", "color": "#E33332" },
+        { "name": "SOP Documentation", "icon": "simple-icons:readthedocs", "color": "#8CA1AF" }
+      ]
+    },
+    {
+      "title": "Platforms",
+      "skills": [
+        { "name": "AWS EC2", "icon": "simple-icons:amazonwebservices", "color": "#FF9900" },
+        { "name": "Shopify", "icon": "simple-icons:shopify", "color": "#7AB55C" },
+        { "name": "Veeva Vault RIM", "icon": "simple-icons:files", "color": "#6366F1" },
+        { "name": "GitHub", "icon": "simple-icons:github", "color": "#A78BFA" }
+      ]
+    },
+    {
+      "title": "AI Tools",
+      "skills": [
+        { "name": "Claude", "icon": "simple-icons:claude", "color": "#D97757" },
+        { "name": "Claude Code", "icon": "simple-icons:anthropic", "color": "#F59E0B" },
+        { "name": "Codex", "icon": "simple-icons:openai", "color": "#10A37F" }
+      ]
+    },
+    {
+      "title": "Healthcare & Regulatory",
+      "skills": [
+        { "name": "Pharmacovigilance", "icon": "simple-icons:medibangpaint", "color": "#00A6E9" },
+        { "name": "Medical Coding", "icon": "simple-icons:openbadges", "color": "#F5A623" },
+        { "name": "FDA / EMA Reporting", "icon": "simple-icons:files", "color": "#14B8A6" },
+        { "name": "GCP & GDPR", "icon": "simple-icons:letsencrypt", "color": "#2ECC71" }
+      ]
+    }
+  ]
+}
