@@ -85,11 +85,6 @@ const inProgressCerts = certsData.filter(c => c.status !== 'Earned');
       <h2 class="section-title">Education</h2>
       <p class="body-text">{personal.education}</p>
     </section>
-
-    <section class="resume-section">
-      <h2 class="section-title">Current Role</h2>
-      <p class="body-text">{personal.currentRole}</p>
-    </section>
   </div>
 
 </div>
@@ -267,10 +262,8 @@ const inProgressCerts = certsData.filter(c => c.status !== 'Earned');
     line-height: 1.4;
   }
 
-  /* Education + Volunteer side by side */
   .resume-footer-row {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 0 24px;
+    grid-template-columns: 1fr;
   }
 </style>
